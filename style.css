@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    height: auto;
+    margin: auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 46px;
+
+}
+
+.logo1 {
+    width: 41px;
+    height: 41px;
+    border-radius: 50%;
+    background-color: #458FF6;
+    color: white;
+    align-content: center;
+    text-align: center;
+}
+
+.ha2 {
+    height: 28px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.txt1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    width: 421.2134704589844px;
+
+}
+
+.che1 {
+    width: 440px;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 19px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    margin-top: 25px;
+}
+
+.btns {
+    margin-left: auto;
+    display: flex;
+    gap: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #1F1534;
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.dm1 {
+    display: flex;
+    gap: 130px;
+}
+
+.foto1 {
+    width: 609px;
+    height: 470px;
+}
+
+.img1 {
+    margin-top: 91px;
+}
+
+.btm {
+    width: 197.7528076171875px;
+    height: 49.124332427978516px;
+    opacity: 1;
+    background-color: white;
+    border-radius: 55px;
+    cursor: pointer;
+    border: 2px solid #458FF6;
+    margin-top: 35px;
+    color: #5A98F2;
+}
+
+.btm:hover {
+    background-color: #458FF6;
+    color: white;
+
+}
+
+.ha3 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.box1 {
+    align-content: center;
+    gap: 30px;
+}
+
+.section2 {
+    width: 952px;
+    height: 176px;
+}
+
+.yozuv1 {
+    margin-top: 92px;
+    text-align: center;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 35px;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.yozuv2 {
+    width: 952px;
+    height: 60.796688079833984px;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    margin-top: 92px;
+    text-align: center;
+    color: #7D7987;
+}
+
+.section3 {
+    width: 1180px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 46px;
+    gap: 20px;
+}
+
+.ra {
+    width: 380px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 10px 40px 50px 0px #E5E9F666;
+    background-color: #E7E7E7;
+
+}
+
+.ra:hover {
+    background-color: #5A98F2;
+    color: white;
+}
+
+.yozuvlar {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    margin-top: 40px;
+
+}
+
+.photos {
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.pyozuv {
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-left: 31px;
+    width: 283px;
+    margin-bottom: 20px;
+}
+
+.tugm1 {
+    margin: auto;
+}
+
+.bx1 {
+    text-align: center;
+    margin-top: 76px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 28px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.sd1 {
+    width: 1180px;
+    margin-top: 80px;
+    gap: 117px;
+    display: flex;
+}
+
+.div1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    width: 434px;
+    margin-bottom: 62px;
+}
+
+.div2 {
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    width: 434px;
+}
+
+.yozuuu {
+    margin: 150px auto;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    width: 462px;
+    height: 56px;
+    background-color: beige;
+}
+
+.blok1 {
+    width: 380px;
+    height: 504px;
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 10px 40px 50px 0px rgba(229, 233, 246, 0.4);
+
+}
+
+.olx1 {
+    margin-left: 15px;
+}
+
+.fotos {
+    width: 380px;
+    height: 240px;
+    border-radius: 20px;
+    margin-bottom: 22px;
+}
+
+.h {
+    margin-top: 44px;
+    justify-self: center;
+    margin-bottom: 230px;
+}
+
+.ad {
+    margin-bottom: 18px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 32px;
+    width: 251px;
+}
+
+.da {
+    margin-bottom: 18px;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    width: 266px;
+}
+
+.bloks {
+    display: flex;
+    gap: 20px;
+}
+
+.sta1 {
+    text-decoration: none;
+    font-family: Mulish;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 28px;
+    color: rgba(64, 137, 237, 1);
+}
+
+.fotter {
+    background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+    width: 1600px;
+    height: 400px;
+    margin-bottom: 120px;
+    align-content: center;
+
+}
+
+.fot {
+    width: auto;
+    height: auto;
+    justify-self: center;
+}
+
+.f {
+    background-color: white;
+    color: #5A98F2;
+}
+
+.fg {
+    display: flex;
+    align-items: center;
+    color: white;
+    width: 386px;
+    gap: 11px;
+    margin-bottom: 17px;
+}
+.ferari{
+display: flex;
+margin-top: 10px;
+gap: 17px;
+margin-bottom: 17px;
+}
+
+.bv {
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 28px;
+    width: 386px;
+    height: 84px;
+}
+
+.uchtadv {
+    width: 544px;
+    height: 101px;
+    display: flex;
+    gap: 90px;
+}
+
+.dvi {
+    display: flex;
+gap: 150px;
+}
+.box1_v{
+    width: 97px;
+height: 101px;
+font-family: Mulish;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 100%;
+color: white;
+text-align: center;
+align-content: center
+}
+.box2_v{
+    width: 97px;
+height: 101px;
+font-family: Mulish;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 100%;
+color: white;
+text-align: center;
+align-content: center
+}
+.box3_v{
+    width: 97px;
+height: 101px;
+font-family: Mulish;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 100%;
+color: white;
+text-align: center;
+align-content: center
+}
